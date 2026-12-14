@@ -1,5 +1,7 @@
 # Word Finder
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/robertjooste)
+
 Word Finder helps you get back to a place in an audiobook from a word, passage, or chapter in your e-book. It runs as a small web app on your computer.
 
 ## Run it
